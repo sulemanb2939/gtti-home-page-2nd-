@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTTI Digital Learning Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> GTTI <span>Hub</span>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#roles" class="nav-link">Portals</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#stats" class="nav-link">Stats</a></li>
+                <li><a href="#contact" class="nav-link btn-secondary">Contact Us</a></li>
+                <li><a href="#login" class="nav-link btn-primary">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-animation"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">Welcome to the future of learning</span>
+                <h1 class="hero-title">Empowering Technical Education at <span class="highlight">GTTI</span></h1>
+                <p class="hero-subtitle">Access your courses, track progress, and manage technical training with our advanced Digital Learning Hub.</p>
+                <div class="hero-btns">
+                    <a href="#roles" class="btn btn-primary">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#features" class="btn btn-outline">Explore Features</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card c1">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Web Dev</span>
+                </div>
+                <div class="floating-card c2">
+                    <i class="fa-solid fa-robot"></i>
+                    <span>Robotics</span>
+                </div>
+                <div class="floating-card c3">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Analytics</span>
+                </div>
+                <div class="hero-image-placeholder">
+                    <!-- Placeholder visual using CSS shape/gradient if no image -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Role Based Access -->
+    <section class="roles section-padding" id="roles">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Select Your Portal</h2>
+                <p>Dedicated dashboards for every stakeholder in the ecosystem.</p>
+            </div>
+            <div class="roles-grid">
+                <div class="role-card" data-role="student">
+                    <div class="card-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                    <h3>Student Portal</h3>
+                    <p>Access course materials, submit assignments, and track your attendance.</p>
+                    <a href="#" class="btn-text">Login as Student <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="role-card" data-role="teacher">
+                    <div class="card-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+                    <h3>Teacher Portal</h3>
+                    <p>Manage classes, grade submissions, and monitor student progress.</p>
+                    <a href="#" class="btn-text">Login as Teacher <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="role-card" data-role="admin">
+                    <div class="card-icon"><i class="fa-solid fa-user-shield"></i></div>
+                    <h3>Admin Portal</h3>
+                    <p>Oversee institute operations, manage users, and generate reports.</p>
+                    <a href="#" class="btn-text">Login as Admin <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features section-padding bg-light" id="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>LMS Features</h2>
+                <p>Powerful tools to enhance the digital learning experience.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fa-solid fa-book-open"></i>
+                    <h4>Digital Curriculum</h4>
+                    <p>Access categorized learning modules and resources anytime.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-video"></i>
+                    <h4>Live Classes</h4>
+                    <p>Integrated video conferencing for remote technical sessions.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <h4>Smart Attendance</h4>
+                    <p>Automated tracking system for students and faculty.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-file-contract"></i>
+                    <h4>Assignments</h4>
+                    <p>Seamless submission and grading workflow.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-certificate"></i>
+                    <h4>Certification</h4>
+                    <p>Generate verifyable e-certificates upon course completion.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-comments"></i>
+                    <h4>Discussion Forum</h4>
+                    <p>Collaborative spaces for peer-to-peer learning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose GTTI -->
+    <section class="why-choose section-padding">
+        <div class="container why-grid">
+            <div class="why-content">
+                <h2>Why Choose GTTI?</h2>
+                <p>We combine traditional technical excellence with modern digital innovation.</p>
+                <ul class="benefits-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Industry-aligned curriculum</li>
+                    <li><i class="fa-solid fa-check-circle"></i> State-of-the-art virtual labs</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Experienced faculty & mentors</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Government recognized certification</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Learn More</a>
+            </div>
+            <div class="why-visual">
+                <!-- CSS Illustration Element -->
+                <div class="tech-graphic">
+                    <div class="circle-graphic"></div>
+                    <div class="floating-icon i1"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="floating-icon i2"><i class="fa-solid fa-microchip"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats section-padding bg-dark" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="5000">0</h3>
+                    <p>Students Enrolled</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="150">0</h3>
+                    <p>Expert Instructors</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="45">0</h3>
+                    <p>Technical Courses</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="98">0</h3>
+                    <p>% Placement Rate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Showcase -->
+    <section class="gallery section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Campus & Life</h2>
+                <p>A glimpse into our digital and physical training environments.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <div class="gallery-overlay">
+                        <span>Digital Lab</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-overlay">
+                        <span>Workshops</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-overlay">
+                        <span>Seminars</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>GTTI Hub</h3>
+                <p>Government Technical Training Institute's premier digital learning platform.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Courses</a></li>
+                    <li><a href="#">Admissions</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> Main Campus, Lahore</li>
+                    <li><i class="fa-solid fa-phone"></i> +92 42 1234567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@gtti.edu.pk</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 GTTI Digital Learning Hub. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
